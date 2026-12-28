@@ -1,0 +1,62 @@
+body{
+    text-align:center;
+}
+.bgn{
+    background-color:white;
+    width:70%;
+    margin:50px auto;
+    padding:30px;
+    border-radius:15px;
+}
+h1{
+    color:#333;
+}
+#flousek{
+    color:green;
+}
+#numbers{
+    margin:20px;
+}
+#numbers button{
+    width:45px;
+    height:45px;
+    margin:5px;
+    padding:0;
+    border:none;
+    border-radius:8px;
+    background-color:#dddddd;
+    color:#333;
+    cursor:pointer;
+    font-size:16px;
+}
+#numbers button.mokhtar{
+    background-color:green;
+    color:white;
+}
+#bet{
+    width:100px;
+    padding:10px;
+    font-size:16px;
+    text-align:center;
+}
+#ajla{
+    font-size:40px;
+    font-weight:bold;
+    color:blue;
+    margin:20px;
+    min-height:50px;
+}
+#message{
+    font-size:20px;
+    font-weight:bold;
+}
+button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    background-color:#3333cc;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
